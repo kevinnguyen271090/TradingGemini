@@ -1,0 +1,5 @@
+{
+  "name": "Crypto & Stock AI Analyst",
+  "description": "An AI-powered application that aggregates news and data to provide detailed analysis, price trend predictions, and trading strategies for crypto, stocks, and forex markets.",
+  "requestFramePermissions": []
+}
